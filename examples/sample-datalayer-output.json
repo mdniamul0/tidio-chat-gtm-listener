@@ -1,0 +1,8 @@
+[
+  {
+    "event": "tidio_chat",
+    "chat_action": "chat_started",
+    "is_first_message": false,
+    "page_path": "/pricing/"
+  }
+]
